@@ -20,7 +20,7 @@ plugins {
 group = "com.mycompany"
 version = "1.0.0"
 
-val nimbusJose4jVersion = "10.11"
+val nimbusJose4jVersion = "10.11.1"
 val springDocVersion = "3.3.0"
 val assertjVersion = "3.27.7"
 val jacocoToolVersion = "0.8.13"
