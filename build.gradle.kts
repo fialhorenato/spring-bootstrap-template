@@ -4,7 +4,7 @@ import org.gradle.api.tasks.compile.JavaCompile
 
 plugins {
 	val kotlinVersion = "2.5.0"
-	val springBootVersion = "4.2.0"
+	val springBootVersion = "4.2.1"
 	val springDependencyVersion = "1.1.7"
 
 	id("org.springframework.boot") version springBootVersion
